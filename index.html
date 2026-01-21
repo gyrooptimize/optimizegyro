@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>GYRO OPTMIZE 🪶</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">GYRO <span>OPTMIZE</span> 🪶</div>
+  <div class="subtitle">Otimizador de Performance para Jogos</div>
+</header>
+
+<div class="container">
+
+  <div class="hero">
+    <h1>🚀 Mais FPS, menos travamentos, mais desempenho</h1>
+    <p>Ideal para PCs fracos, médios e gamers competitivos.</p>
+
+    <button class="btn primary" onclick="abrirCompra()">💳 Comprar Agora</button>
+    <a class="btn secondary" href="https://discord.gg/emRfWKKxVq" target="_blank">🎮 Discord</a>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>⚡ Mais FPS</h3>
+      <p>Otimizações reais no Windows e nos jogos.</p>
+    </div>
+    <div class="card">
+      <h3>🧹 Limpeza Inteligente</h3>
+      <p>Remove lixo, cache e arquivos inúteis.</p>
+    </div>
+    <div class="card">
+      <h3>🥔 Modo PC Fraco</h3>
+      <p>Configs especiais para rodar jogos melhor.</p>
+    </div>
+    <div class="card">
+      <h3>🔒 Seguro</h3>
+      <p>Não é cheat, não mexe em arquivos do jogo.</p>
+    </div>
+  </div>
+
+  <div id="comprar" class="pix-box" style="display:none;">
+    <h2>💜 Comprar GYRO OTMS</h2>
+    <p class="price">Preço: <b>R$ 19,90</b></p>
+
+    <p>Copie o PIX abaixo:</p>
+
+    <textarea id="pixcode" readonly>
+00020126580014BR.GOV.BCB.PIX0136aa26824f-ad41-4505-93cb-0bccf1571ef6520400005303986540519.905802BR5922Gustavo Brito da Silva6009SAO PAULO62140510aAFVtcg95L6304158A
+    </textarea>
+
+    <button class="btn primary" onclick="copiarPix()">📋 Copiar PIX</button>
+
+    <p id="msg"></p>
+
+    <p class="after">Após o pagamento, envie o comprovante no <b>Discord: gyrobollas</b></p>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 - GYRO OTMS
+</footer>
+
+<script>
+function abrirCompra(){
+  const box = document.getElementById("comprar");
+  box.style.display = "block";
+  box.scrollIntoView({ behavior: "smooth" });
+}
+
+function copiarPix(){
+  const pix = document.getElementById("pixcode");
+  pix.select();
+  pix.setSelectionRange(0,99999);
+  document.execCommand("copy");
+  document.getElementById("msg").innerText = "✅ PIX copiado!";
+}
+</script>
+
+
+</body>
+</html>
